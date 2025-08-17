@@ -1,0 +1,34 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/**/*.pyc
+backend/.env
+backend/logs/
+backend/static/
+backend/app/**/__pycache__/
+backend/app/**/*.pyc
+
+# Jupyter Notebook checkpoints
+backend/.ipynb_checkpoints/
+backend/trials.ipynb
+
+# Model files and ONNX artifacts
+backend/app/langgraph/nodes/
+*.onnx
+
+# VSCode
+.vscode/
+
+# Node.js
+frontend/node_modules/
+frontend/.env
+frontend/dist/
+frontend/.next/
+frontend/.cache/
+frontend/bun.lockb
+
+# OS files
+.DS_Store
+Thumbs.db
+
+#
